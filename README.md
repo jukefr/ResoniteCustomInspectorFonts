@@ -2,6 +2,12 @@
 
 Change the font used in Resonite's inspector panels and developer UI to whatever you want.
 
+[![GitHub release](https://img.shields.io/github/v/release/jukefr/ResoniteCustomInspectorFonts?style=flat-square&logo=github)](https://github.com/jukefr/ResoniteCustomInspectorFonts/releases)
+[![Build](https://img.shields.io/github/actions/workflow/status/jukefr/ResoniteCustomInspectorFonts/build-and-release.yml?style=flat-square&logo=githubactions&logoColor=white&label=Build)](https://github.com/jukefr/ResoniteCustomInspectorFonts/actions/workflows/build-and-release.yml)
+![.NET](https://img.shields.io/badge/Resonite-.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+[![License](https://img.shields.io/badge/license-GPL--3.0-blue?style=flat-square)](https://github.com/jukefr/ResoniteCustomInspectorFonts/blob/master/LICENSE)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/cmoswipe)
+
 Instead of the default Radiant UI font, you can use **any FontChain component** on your avatar. Set up one slot for regular text and another for bold text — the mod handles the rest.
 
 ## Quick start
